@@ -25,7 +25,7 @@
 
 ## About
 
-Hi, I'm **benalexhh**. Hier kannst du kurz deinen Tech-Stack, aktuelle Projekte und Interessen beschreiben.
+Moin, I'm **benalexhh**. 
 
 ## By the numbers
 
