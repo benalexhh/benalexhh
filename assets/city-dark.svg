@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 320" width="100%">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .rise { opacity: 0; animation: riseUp 0.7s ease forwards; }
+    @keyframes riseUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+  <rect width="850" height="320" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="24" y="34" fill="#e6edf3" font-size="15" font-weight="700">Isometric Repository City</text>
+  <text x="24" y="54" fill="#8b949e" font-size="12">One tower per repository — height reflects stars &amp; size</text>
+  
+        <g class="rise" style="animation-delay:0.00s">
+          <polygon points="407,16 425,25 425,133 407,124" fill="#58a6ff" fill-opacity="0.72"/>
+          <polygon points="425,25 443,16 443,124 425,133" fill="#58a6ff" fill-opacity="0.45"/>
+          <polygon points="425,7 443,16 425,25 407,16" fill="#58a6ff" fill-opacity="0.95"/>
+        </g>
+        <g class="rise" style="animation-delay:0.05s">
+          <polygon points="445,123 463,132 463,153 445,144" fill="#a371f7" fill-opacity="0.72"/>
+          <polygon points="463,132 481,123 481,144 463,153" fill="#a371f7" fill-opacity="0.45"/>
+          <polygon points="463,114 481,123 463,132 445,123" fill="#a371f7" fill-opacity="0.95"/>
+        </g>
+        <g class="rise" style="animation-delay:0.10s">
+          <polygon points="483,146 501,155 501,173 483,164" fill="#3fb950" fill-opacity="0.72"/>
+          <polygon points="501,155 519,146 519,164 501,173" fill="#3fb950" fill-opacity="0.45"/>
+          <polygon points="501,137 519,146 501,155 483,146" fill="#3fb950" fill-opacity="0.95"/>
+        </g>
+</svg>

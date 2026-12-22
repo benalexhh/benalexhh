@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 320" width="100%">
+  <defs>
+    <radialGradient id="planetGrad-dark" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#161b22" stop-opacity="0.95"/>
+    </radialGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .spin { transform-origin: 425px 160px; animation: spin 28s linear infinite; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  </style>
+  <rect width="850" height="320" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="24" y="34" fill="#e6edf3" font-size="15" font-weight="700">Repository Orbit</text>
+  <text x="24" y="54" fill="#8b949e" font-size="12">3 repositories mapped in 3D space</text>
+  
+        <ellipse cx="425" cy="160" rx="170" ry="52" fill="none"
+          stroke="#30363d" stroke-width="1.2" stroke-dasharray="5 6"
+          transform="rotate(-16 425 160)"/>
+        <ellipse cx="425" cy="160" rx="225" ry="68" fill="none"
+          stroke="#30363d" stroke-width="1.2" stroke-dasharray="5 6"
+          transform="rotate(12 425 160)"/>
+        <ellipse cx="425" cy="160" rx="285" ry="84" fill="none"
+          stroke="#30363d" stroke-width="1.2" stroke-dasharray="5 6"
+          transform="rotate(-8 425 160)"/>
+  <circle cx="425" cy="160" r="85" fill="url(#planetGrad-dark)" stroke="#58a6ff" stroke-opacity="0.4" stroke-width="1.5"/>
+  <g class="spin">
+    
+        <circle cx="488.4" cy="216.7" r="3.2" fill="#58a6ff">
+          <animate attributeName="opacity" values="0.35;1;0.35" dur="3.5s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="362.3" cy="160.0" r="3.2" fill="#a371f7">
+          <animate attributeName="opacity" values="0.35;1;0.35" dur="4.2s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="430.5" cy="103.3" r="3.2" fill="#3fb950">
+          <animate attributeName="opacity" values="0.35;1;0.35" dur="4.9s" repeatCount="indefinite"/>
+        </circle>
+  </g>
+  
+        <g transform="rotate(-16 425 160)">
+          <circle r="4.5" fill="#58a6ff">
+            <animateMotion dur="10s" repeatCount="indefinite" path="M 255,160 a 170,52 0 1,0 340,0 a 170,52 0 1,0 -340,0"/>
+          </circle>
+        </g>
+        <g transform="rotate(12 425 160)">
+          <circle r="4.5" fill="#a371f7">
+            <animateMotion dur="13s" repeatCount="indefinite" path="M 200,160 a 225,68 0 1,0 450,0 a 225,68 0 1,0 -450,0"/>
+          </circle>
+        </g>
+        <g transform="rotate(-8 425 160)">
+          <circle r="4.5" fill="#3fb950">
+            <animateMotion dur="16s" repeatCount="indefinite" path="M 145,160 a 280,84 0 1,0 560,0 a 280,84 0 1,0 -560,0"/>
+          </circle>
+        </g>
+</svg>
